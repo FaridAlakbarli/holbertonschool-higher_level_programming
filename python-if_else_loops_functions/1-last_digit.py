@@ -15,7 +15,7 @@ if number > 0:
         print(f"{string1} {number} is {last_digit} {s6}")
 
 elif number < 0:
-    last_digit = - ( abs(number) % 10)
+    last_digit = - (abs(number) % 10)
 
     if last_digit != 0:
         print(f"{string1} {number} is {last_digit} {s6}")
