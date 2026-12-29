@@ -1,8 +1,5 @@
-#!/usr/bin/python3gi
+#!/usr/bin/python3
 def islower(c):
-    if ord(c) < 91:
-        status = "upper"
-    else:
-        status = "lower"
-    return status
-print(f"{islower(c)} is {status}")
+    if ord(c) >= 97 and ord(c) <= 122:
+        return True
+    return False
