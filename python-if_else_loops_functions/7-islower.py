@@ -5,4 +5,4 @@ def islower(c):
     else:
         status = "lower"
     return status
-print(f"{c} is {status}")
+print(f"{islower(c)} is {status}")
