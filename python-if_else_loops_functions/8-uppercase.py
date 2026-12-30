@@ -7,3 +7,4 @@ def uppercase(str):
         else:
             result += a
     print("{}".format(result))
+    
