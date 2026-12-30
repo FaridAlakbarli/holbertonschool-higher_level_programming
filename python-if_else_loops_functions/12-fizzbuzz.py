@@ -1,13 +1,13 @@
 #!/usr/bin/python3
+
+
 def fizzbuzz():
-    string = ""
-    for i in range(1,101):
-        if i % 3 == 0:
-            string += "Fizz"
+    for i in range(1, 101):
+        if i % 3 == 0 and i % 5 == 0:
+            print("FizzBuzz", end=" ")
+        elif i % 3 == 0:
+            print("Fizz", end=" ")
         elif i % 5 == 0:
-            string += "Buzz"
-        elif i % 3 == 0 and i % 5 == 0:
-            string += "FizzBuzz"
+            print("Buzz", end=" ")
         else:
-            string += i
-    print("{}".format(string))
+            print("{}".format(i), end=" ")
